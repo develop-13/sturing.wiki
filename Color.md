@@ -1,35 +1,36 @@
-gray-1000 - <span style="color:#010101">#010101</span>
 
-gray-900 - <span style="color:#313131">#313131</span>
+gray-1000 - <p>$\huge{\rm{\color{#010101}#010101}}$</p>
 
-gray-800 - <span style="color:#4D4D4D">#4D4D4D</span>
+gray-900 - <p>$\huge{\rm{\color{#313131}#313131}}$</p>
 
-gray-700 - <span style="color:#676767">#676767</span>
+gray-800 - <p>$\huge{\rm{\color{#4D4D4D}#4D4D4D}}$</p>
 
-gray-600 - <span style="color:#909090">#909090</span>
+gray-700 - <p>$\huge{\rm{\color{#676767}#676767}}$</p>
 
-gray-500 - <span style="color:#B5B5B5">#B5B5B5</span>
+gray-600 - <p>$\huge{\rm{\color{#909090}#909090}}$</p>
 
-gray-400 - <span style="color:#D0D0D0">#D0D0D0</span>
+gray-500 - <p>$\huge{\rm{\color{#B5B5B5}#B5B5B5}}$</p>
 
-gray-300 - <span style="color:#E3E3E3">#E3E3E3</span>
+gray-400 - <p>$\huge{\rm{\color{#D0D0D0}#D0D0D0}}$</p>
 
-gray-200 - <span style="color:#F3F3F3">#F3F3F3</span>
+gray-300 - <p>$\huge{\rm{\color{#E3E3E3}#E3E3E3}}$</p>
 
-gray-100 - <span style="color:#F9F9F9">#F9F9F9</span>
+gray-200 - <p>$\huge{\rm{\color{#F3F3F3}#F3F3F3}}$</p>
 
-mainColor-700 - <span style="color:#1544D0">#1544D0</span>
+gray-100 - <p>$\huge{\rm{\color{#F9F9F9}#F9F9F9}}$</p>
 
-mainColor - <span style="color:#4171FF">#4171FF</span>
+mainColor-700 - <p>$\huge{\rm{\color{#1544D0}#1544D0}}$</p>
 
-subColor - <span style="color:#6284E8">#6284E8</span>
+mainColor - <p>$\huge{\rm{\color{#4171FF}#4171FF}}$</p>
 
-main-400 - <span style="color:#A0B8FF">#A0B8FF</span>
+subColor - <p>$\huge{\rm{\color{#6284E8}#6284E8}}$</p>
 
-main-300 - <span style="color:#A0B8FF">#A0B8FF</span>
+main-400 - <p>$\huge{\rm{\color{#A0B8FF}#A0B8FF}}$</p>
 
-main-200 - <span style="color:#D9E3FF">#D9E3FF</span>
+main-300 - <p>$\huge{\rm{\color{#A0B8FF}#A0B8FF}}$</p>
 
-main-100 - <span style="color:#ECF1FF">#ECF1FF</span>
+main-200 - <p>$\huge{\rm{\color{#D9E3FF}#D9E3FF}}$</p>
 
-error - <span style="color:#FF0000">#FF0000</span>
+main-100 - <p>$\huge{\rm{\color{#ECF1FF}#ECF1FF}}$</p>
+
+error - <p>$\huge{\rm{\color{#FF0000}#FF0000}}$</p>
