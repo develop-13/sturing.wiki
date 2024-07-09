@@ -1,6 +1,4 @@
-
-gray-1000
-<p>$\huge{\rm{\color{#010101}#010101}}$</p>
+<p>$\huge{\rm{\color{#010101}gray-1000}}$</p>
 
 gray-900
 <p>$\huge{\rm{\color{#313131}#313131}}$</p>
